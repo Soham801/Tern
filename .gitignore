@@ -1,0 +1,21 @@
+# Stage 1 publishes only the CLI, its tests and the approved documentation.
+/*
+!/.gitignore
+!/README.md
+!/spec.md
+!/src/
+!/tests/
+
+/src/*
+!/src/*.mjs
+/tests/*
+!/tests/*.test.mjs
+
+# Keep local configuration and credential files out of source and test folders.
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.*
+secrets.*
